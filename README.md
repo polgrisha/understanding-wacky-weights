@@ -4,6 +4,8 @@ This repository contains the official code and analysis scripts for the paper:
 
 > **"Understanding Wacky Weights: A Dissection of SPLADE’s Learned Term Importance" https://arxiv.org/abs/2605.19628**
 
+Accepted as a reproducibility paper at [SIGIR 2026](https://sigir2026.org/).
+
 ### Requirements
 
 This project requires **Python 3.11**.
